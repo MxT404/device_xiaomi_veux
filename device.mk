@@ -81,8 +81,8 @@ PRODUCT_PACKAGES += \
 
 $(call soong_config_set_bool,camera,override_format_from_reserved,true)
 $(call soong_config_set,libcameraservice,ext_lib,//device/xiaomi/veux:libcameraservice_extension.veux)
-# Pass every camera client's package name to the Xiaomi HAL as a session parameter.
-$(call soong_config_set,camera,package_name,com.xiaomi.sessionparams.clientName)
+# Leave camera.package_name unset. Lunaris caches the injected clientName as a
+# session key, so requests without it can repeatedly reconfigure CamX.
 
 # DebugFS
 PRODUCT_SET_DEBUGFS_RESTRICTIONS := true

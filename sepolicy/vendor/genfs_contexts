@@ -4,6 +4,9 @@ genfscon sysfs /module/aw882xx_dlkm/parameters/smartpa_type                     
 # Battery
 genfscon sysfs /devices/platform/soc/soc:qcom_wt_chg                               u:object_r:vendor_sysfs_battery_supply:s0
 
+# Camera
+genfscon sysfs /devices/platform/soc/5c1b000.qcom,cci0/5c1b000.qcom,cci0:qcom,camera-flash@0/torch_strength u:object_r:vendor_sysfs_torch:s0
+
 # Extcon
 genfscon sysfs /devices/platform/soc/soc:rt-pd-manager/extcon                      u:object_r:sysfs_extcon:s0
 

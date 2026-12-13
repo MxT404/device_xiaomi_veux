@@ -118,6 +118,9 @@ on boot
     chmod 0644 /sys/bus/platform/devices/soc:fpc1020/compatible_all
     chown system system /sys/class/thermal/thermal_message/sconfig
 
+    # The flash component may bind after the platform device uevent.
+    chown cameraserver camera /sys/devices/platform/soc/5c1b000.qcom,cci0/5c1b000.qcom,cci0:qcom,camera-flash@0/torch_strength
+
     mkdir /mnt/vendor/persist/camera 0777 system system
     chmod 0666 /mnt/vendor/persist/camera/rear_dc_cal_wu.bin
     chmod 0666 /data/vendor/camera/com.xiaomi.dcal.wu.data

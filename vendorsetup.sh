@@ -9,9 +9,6 @@ fi
 if [ ! -d "hardware/xiaomi" ]; then
     git clone https://github.com/LineageOS/android_hardware_xiaomi.git hardware/xiaomi
 fi
-
-if [ ! -d "packages_apps_LunarisDolby"]; then
-     git clone https://github.com/avalon-stuffs/android_packages_apps_LunarisDolby packages/apps/LunarisDolby
 fi   
 
 # Xiaomi Camera (MIUI Camera)
@@ -24,8 +21,8 @@ if [ ! -d "vendor/xiaomi/camera" ]; then
 fi
 
 # Dolby
-if [ ! -d "vendor/sony/dolby" ]; then
-    git clone https://github.com/avalon-stuffs/proprietary_vendor_sony_dolby.git vendor/sony/dolby
+if [ ! -d "hardware/dolby" ]; then
+    git clone https://github.com/swiitch-OFF-Lab/hardware_dolby/tree/sony-A17 hardware/dolby
 fi
 
 # Bluetooth

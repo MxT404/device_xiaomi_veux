@@ -113,13 +113,8 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/display/displayconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630947081618265473.xml
 
 # Dolby
+TARGET_INCLUDES_DolbyVision := true
 $(call inherit-product, hardware/dolby/dolby.mk)
-
-# Dolby 32-bit effect libs (veux's audio effect HAL is 32-bit)
-PRODUCT_PACKAGES += \
-    dolby_libhwdap_32 \
-    dolby_libdapparamstorage_32 \
-    dolby_dms_client_32
 
 # DRM
 PRODUCT_PACKAGES += \
